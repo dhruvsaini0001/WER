@@ -1,0 +1,12 @@
+# It is strongly recommended to install torch, torchvision, and torchaudio
+# using the official commands from pytorch.org to ensure compatibility.
+# Example for CUDA 12.1:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+transformers==4.35.2
+datasets==2.15.0
+evaluate==0.4.1
+sentencepiece==0.1.99
+librosa==0.10.1
+soundfile==0.12.1
+accelerate
